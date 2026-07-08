@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF61D8,50:A78BFA,100:2CB1BC&height=200&section=header&text=Nikhil%20Charan&fontSize=48&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20Engineer%20%7C%20Data%20Analyst%20%7C%20Cloud%20Explorer&descAlignY=55&descSize=18"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF61D8,25:A78BFA,50:6D5FFD,75:2CB1BC,100:0FE0C4&height=260&section=header&text=Nikhil%20Charan&fontSize=56&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%2FML%20Engineer%20%E3%83%BB%20Data%20Analyst%20%E3%83%BB%20Cloud%20Explorer&descAlignY=52&descSize=19"/>
 
-<img src="https://user-images.githubusercontent.com/74038190/213760705-0d5bf320-4f43-4352-b74b-0889ae726bf7.gif" width="120">
+<img src="https://user-images.githubusercontent.com/74038190/213760705-0d5bf320-4f43-4352-b74b-0889ae726bf7.gif" width="110">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FF61D8&center=true&vCenter=true&multiline=true&width=650&height=90&lines=Konnichiwa%2C+I'm+Nikhil+%E2%9C%A8;Building+ML+models+that+ship+%F0%9F%9A%80;Level%3A+Final-Year+IT+Student+%40+VIIT;Current+Quest%3A+MoleCraft+-+AI+Drug+Discovery" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=800&color=FF61D8&center=true&vCenter=true&multiline=true&repeat=true&width=680&height=100&lines=Konnichiwa%2C+I'm+Nikhil+%E2%9C%A8;Building+ML+models+that+ship+%F0%9F%9A%80;Level%3A+Final-Year+IT+Student+%40+VIIT;Current+Quest%3A+MoleCraft+-+AI+Drug+Discovery+%F0%9F%A7%AC" alt="Typing SVG" />
 
 <br/>
 
@@ -15,7 +15,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF61D8,50:A78BFA,100:2CB1BC&height=4&section=header"/>
 
 ### 🎴 About Me
 
@@ -29,34 +29,34 @@ guild: Open to AI / Automation internship roles
 contact: medikondanikhilcharan@gmail.com
 ```
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2CB1BC,50:A78BFA,100:FF61D8&height=4&section=header"/>
 
 ### ⚔️ Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-FF61D8?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-A78BFA?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-2CB1BC?style=flat-square&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-FF61D8?style=flat-square&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-A78BFA?style=flat-square&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-2CB1BC?style=flat-square&logo=fastapi&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/PyTorch-FF61D8?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-A78BFA?style=flat-square&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/pandas-2CB1BC?style=flat-square&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-FF61D8?style=flat-square&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-A78BFA?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2CB1BC?style=flat-square&logo=docker&logoColor=white" />
-  <br/>
-  <img src="https://img.shields.io/badge/AWS-FF61D8?style=flat-square&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-A78BFA?style=flat-square&logo=powerbi&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI_API-2CB1BC?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Zapier-FF61D8?style=flat-square&logo=zapier&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-A78BFA?style=flat-square&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-2CB1BC?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=py,java,react,nextjs,nodejs,fastapi,pytorch,sklearn,postgres,docker,aws,git&theme=dark&perline=6" />
 </p>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/OpenAI_API-FF61D8?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zapier-A78BFA?style=flat-square&logo=zapier&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-2CB1BC?style=flat-square&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-FF61D8?style=flat-square&logo=powerbi&logoColor=white" />
+  <img src="https://img.shields.io/badge/pandas-A78BFA?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-2CB1BC?style=flat-square&logo=numpy&logoColor=white" />
+</p>
+
+#### 📈 Power Levels
+
+<p align="left">
+  Python&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://progress-bar.dev/90/?scale=100&title=&width=200&color=ff61d8&suffix=%20"/><br/>
+  Machine&nbsp;Learning&nbsp;<img src="https://progress-bar.dev/85/?scale=100&title=&width=200&color=a78bfa&suffix=%20"/><br/>
+  Cloud&nbsp;(AWS)&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://progress-bar.dev/75/?scale=100&title=&width=200&color=2cb1bc&suffix=%20"/><br/>
+  React&nbsp;/&nbsp;Next.js&nbsp;&nbsp;<img src="https://progress-bar.dev/70/?scale=100&title=&width=200&color=ff61d8&suffix=%20"/><br/>
+  Automation&nbsp;(n8n,&nbsp;Zapier)&nbsp;<img src="https://progress-bar.dev/80/?scale=100&title=&width=200&color=a78bfa&suffix=%20"/>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF61D8,50:A78BFA,100:2CB1BC&height=4&section=header"/>
 
 ### 📊 Stats Panel
 
@@ -73,7 +73,11 @@ contact: medikondanikhilcharan@gmail.com
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nikhil0809&theme=react-dark&bg_color=0D1117&color=FF61D8&line=A78BFA&point=2CB1BC&hide_border=true" width="95%"/>
 </p>
 
----
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Nikhil0809&theme=radical&no-frame=true&no-bg=true&row=1&column=6&margin-w=8" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2CB1BC,50:A78BFA,100:FF61D8&height=4&section=header"/>
 
 ### 🏆 Achievements & Activities
 
@@ -83,7 +87,7 @@ contact: medikondanikhilcharan@gmail.com
 - 🎬 **Short Film Editor** — edited a short film that crossed [2,900+ views](https://youtu.be/eCL5JzHWNZE?si=ECWe4PU5LpowLLXU)
 - 📜 **Certifications:** AI & ML (EduSkills / AICTE) · Python (Cisco) · Cybersecurity (Cisco) · AWS Cloud (EduSkills) · Data Analytics (Thiranex)
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF61D8,50:A78BFA,100:2CB1BC&height=4&section=header"/>
 
 ### 🌸 Featured Projects
 
@@ -103,7 +107,7 @@ contact: medikondanikhilcharan@gmail.com
   </a>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2CB1BC,50:A78BFA,100:FF61D8&height=4&section=header"/>
 
 ### 📈 Contribution Snake
 
@@ -111,14 +115,12 @@ contact: medikondanikhilcharan@gmail.com
   <img src="https://raw.githubusercontent.com/Nikhil0809/Nikhil0809/output/github-contribution-grid-snake-dark.svg" width="90%" />
 </p>
 
-> ⚠️ This snake needs a one-time GitHub Action setup — instructions below.
-
----
+> ⚠️ Needs a one-time GitHub Action setup — see instructions below.
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Nikhil0809&style=for-the-badge&color=FF61D8&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB1BC,50:A78BFA,100:FF61D8&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB1BC,50:A78BFA,100:FF61D8&height=120&section=footer"/>
 </div>
