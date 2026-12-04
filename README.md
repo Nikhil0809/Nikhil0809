@@ -193,7 +193,11 @@ My personal portfolio site — the design playground behind NIKHIL.EXE.
 
 <img src="assets/divider-cyber.svg" width="100%"/>
 
-`SEC.05 // LIVE TELEMETRY & ACTIVITY MATRIX`
+<img src="assets/animated-portrait.svg" width="100%" alt="Slow-moving ASCII portrait of Medikonda Nikhil Charan"/>
+
+<img src="assets/divider-cyber.svg" width="100%"/>
+
+`SEC.06 // LIVE TELEMETRY & ACTIVITY MATRIX`
 
 ## SYSTEM TELEMETRY.
 
@@ -230,7 +234,7 @@ My personal portfolio site — the design playground behind NIKHIL.EXE.
 
 <img src="assets/divider-cyber.svg" width="100%"/>
 
-`SEC.06 // LIVE CONTRIBUTION GRID · AUTOMATED VIA GITHUB ACTIONS`
+`SEC.07 // LIVE CONTRIBUTION GRID · AUTOMATED VIA GITHUB ACTIONS`
 
 <div align="center">
 
@@ -243,7 +247,7 @@ My personal portfolio site — the design playground behind NIKHIL.EXE.
 
 <img src="assets/divider-cyber.svg" width="100%"/>
 
-`SEC.07 // ROOT SHELL SIMULATION`
+`SEC.08 // ROOT SHELL SIMULATION`
 
 <img src="assets/secret-terminal.svg" width="100%" alt="NIKHIL.EXE root shell"/>
 
