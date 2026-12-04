@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="640" alt="NIKHIL.EXE"/>
+<img src="banne.svg" width="640" alt="NIKHIL.EXE"/>
 
 <!-- after running make_portrait.py, uncomment: -->
 <!-- <img src="assets/portrait.svg" width="300" alt="portrait"/> -->
