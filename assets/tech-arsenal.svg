@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 400" width="1040" height="400" role="img" aria-label="My Technical Arsenal">
+<defs>
+    <linearGradient id="bgMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="55%" stop-color="#090D1A"/>
+      <stop offset="100%" stop-color="#0D0817"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="55%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#FF2A6D"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#1E293B"/>
+    </pattern>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0E1729" stroke-width="1"/>
+    </pattern>
+  </defs>
+<rect width="1040" height="400" rx="12" fill="url(#bgMain)"/>
+<rect width="1040" height="400" rx="12" fill="url(#grid)"/>
+<rect x="1" y="1" width="1038" height="398" rx="11" fill="none" stroke="#1A2C44" stroke-width="1"/>
+<path d="M1 22 L1 1 L22 1 M1018 1 L1039 1 L1039 22 M1 378 L1 399 L22 399 M1018 399 L1039 399 L1039 378" fill="none" stroke="#00F5FF" stroke-width="2"/>
+<text x="32" y="38" fill="#00F5FF" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="11" font-weight="700" letter-spacing="2.4">SEC.04 // EQUIPMENT INVENTORY</text>
+<text x="1008" y="38" text-anchor="end" fill="#64748B" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" letter-spacing="1.4">VERIFIED FROM RESUME + SHIPPED CODE</text>
+<text x="32" y="74" fill="#F8FAFC" font-family="'Avenir Next','Segoe UI',Helvetica,sans-serif" font-size="27" font-weight="800" letter-spacing="1.4">MY TECHNICAL ARSENAL.</text>
+<text x="1008" y="74" text-anchor="end" fill="#475569" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10">06 MODULES / BAY</text>
+<rect x="26" y="98" width="486" height="142" rx="10" fill="#070C17" stroke="#16354E" stroke-width="1"/>
+<circle cx="46" cy="122" r="4" fill="#00F5FF"/>
+<text x="58" y="126" fill="#00F5FF" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="11.5" font-weight="700" letter-spacing="1.8">01 // LANGUAGES &amp; CORE</text>
+<text x="500" y="126" text-anchor="end" fill="#475569" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="9.5">06 MODULES</text>
+<g><rect x="42" y="146" width="49" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="42" y="151" width="3" height="20" rx="1.5" fill="#00F5FF"/><text x="54" y="165.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">Java</text></g>
+<g><rect x="101.4" y="146" width="62" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="101.4" y="151" width="3" height="20" rx="1.5" fill="#00F5FF"/><text x="113.4" y="165.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">Python</text></g>
+<g><rect x="173.5" y="146" width="88" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="173.5" y="151" width="3" height="20" rx="1.5" fill="#00F5FF"/><text x="185.5" y="165.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">JavaScript</text></g>
+<g><rect x="42" y="188" width="43" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="42" y="193" width="3" height="20" rx="1.5" fill="#00F5FF"/><text x="54" y="207.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">SQL</text></g>
+<g><rect x="95.05" y="188" width="119" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="95.05" y="193" width="3" height="20" rx="1.5" fill="#00F5FF"/><text x="107.05" y="207.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">Data Structures</text></g>
+<g><rect x="224.3" y="188" width="43" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="224.3" y="193" width="3" height="20" rx="1.5" fill="#00F5FF"/><text x="236.3" y="207.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">OOP</text></g>
+<rect x="528" y="98" width="486" height="142" rx="10" fill="#090A18" stroke="#362254" stroke-width="1"/>
+<circle cx="548" cy="122" r="4" fill="#C084FC"/>
+<text x="560" y="126" fill="#C084FC" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="11.5" font-weight="700" letter-spacing="1.8">02 // FULL-STACK ENGINEERING</text>
+<text x="1002" y="126" text-anchor="end" fill="#475569" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="9.5">06 MODULES</text>
+<g><rect x="544" y="146" width="75" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="544" y="151" width="3" height="20" rx="1.5" fill="#C084FC"/><text x="556" y="165.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">React.js</text></g>
+<g><rect x="628.8" y="146" width="68" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="628.8" y="151" width="3" height="20" rx="1.5" fill="#C084FC"/><text x="640.8" y="165.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">Next.js</text></g>
+<g><rect x="707.25" y="146" width="68" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="707.25" y="151" width="3" height="20" rx="1.5" fill="#C084FC"/><text x="719.25" y="165.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">Node.js</text></g>
+<g><rect x="544" y="188" width="88" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="544" y="193" width="3" height="20" rx="1.5" fill="#C084FC"/><text x="556" y="207.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">Express.js</text></g>
+<g><rect x="641.5" y="188" width="68" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="641.5" y="193" width="3" height="20" rx="1.5" fill="#C084FC"/><text x="653.5" y="207.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">FastAPI</text></g>
+<g><rect x="719.95" y="188" width="81" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="719.95" y="193" width="3" height="20" rx="1.5" fill="#C084FC"/><text x="731.95" y="207.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">REST APIs</text></g>
+<rect x="26" y="258" width="486" height="116" rx="10" fill="#100811" stroke="#4D1E34" stroke-width="1"/>
+<circle cx="46" cy="282" r="4" fill="#FF4D88"/>
+<text x="58" y="286" fill="#FF4D88" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="11.5" font-weight="700" letter-spacing="1.8">03 // DATA &amp; AI</text>
+<text x="500" y="286" text-anchor="end" fill="#475569" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="9.5">06 MODULES</text>
+<g><rect x="42" y="306" width="88" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="42" y="311" width="3" height="20" rx="1.5" fill="#FF4D88"/><text x="54" y="325.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">PostgreSQL</text></g>
+<g><rect x="139.5" y="306" width="68" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="139.5" y="311" width="3" height="20" rx="1.5" fill="#FF4D88"/><text x="151.5" y="325.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">MongoDB</text></g>
+<g><rect x="217.95" y="306" width="107" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="217.95" y="311" width="3" height="20" rx="1.5" fill="#FF4D88"/><text x="229.95" y="325.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">RAG Pipelines</text></g>
+<g><rect x="42" y="348" width="75" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="42" y="353" width="3" height="20" rx="1.5" fill="#FF4D88"/><text x="54" y="367.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">LLM Apps</text></g>
+<g><rect x="126.8" y="348" width="43" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="126.8" y="353" width="3" height="20" rx="1.5" fill="#FF4D88"/><text x="138.8" y="367.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">SVM</text></g>
+<g><rect x="179.85" y="348" width="126" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="179.85" y="353" width="3" height="20" rx="1.5" fill="#FF4D88"/><text x="191.85" y="367.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">Cross-Validation</text></g>
+<rect x="528" y="258" width="486" height="116" rx="10" fill="#061110" stroke="#184734" stroke-width="1"/>
+<circle cx="548" cy="282" r="4" fill="#39FF88"/>
+<text x="560" y="286" fill="#39FF88" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="11.5" font-weight="700" letter-spacing="1.8">04 // CLOUD &amp; TOOLS</text>
+<text x="1002" y="286" text-anchor="end" fill="#475569" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="9.5">06 MODULES</text>
+<g><rect x="544" y="306" width="43" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="544" y="311" width="3" height="20" rx="1.5" fill="#39FF88"/><text x="556" y="325.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">AWS</text></g>
+<g><rect x="597.05" y="306" width="88" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="597.05" y="311" width="3" height="20" rx="1.5" fill="#39FF88"/><text x="609.05" y="325.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">CloudWatch</text></g>
+<g><rect x="694.55" y="306" width="62" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="694.55" y="311" width="3" height="20" rx="1.5" fill="#39FF88"/><text x="706.55" y="325.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">Docker</text></g>
+<g><rect x="544" y="348" width="56" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="544" y="353" width="3" height="20" rx="1.5" fill="#39FF88"/><text x="556" y="367.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">Linux</text></g>
+<g><rect x="609.75" y="348" width="100" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="609.75" y="353" width="3" height="20" rx="1.5" fill="#39FF88"/><text x="621.75" y="367.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">Git / GitHub</text></g>
+<g><rect x="719.95" y="348" width="68" height="30" rx="5" fill="#0A1220" stroke="#1E324B" stroke-width="1"/><rect x="719.95" y="353" width="3" height="20" rx="1.5" fill="#39FF88"/><text x="731.95" y="367.5" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" font-weight="600">Postman</text></g>
+</svg>

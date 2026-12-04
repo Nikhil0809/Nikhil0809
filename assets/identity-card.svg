@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 300" width="1040" height="300" role="img" aria-label="The Human Behind The Pixels — Medikonda Nikhil Charan">
+<defs>
+    <linearGradient id="bgMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="55%" stop-color="#090D1A"/>
+      <stop offset="100%" stop-color="#0D0817"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5FF"/>
+      <stop offset="55%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#FF2A6D"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#1E293B"/>
+    </pattern>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#0E1729" stroke-width="1"/>
+    </pattern>
+  </defs>
+<rect width="1040" height="300" rx="12" fill="url(#bgMain)"/>
+<rect width="1040" height="300" rx="12" fill="url(#dots)" opacity="0.6"/>
+<rect x="1" y="1" width="1038" height="298" rx="11" fill="none" stroke="#1A2C44" stroke-width="1"/>
+<rect x="26" y="28" width="4" height="244" rx="2" fill="url(#rail)"/>
+<text x="48" y="44" fill="#00F5FF" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="11" font-weight="700" letter-spacing="2.4">SEC.01 // DIGITAL IDENTITY</text>
+<text x="996" y="44" text-anchor="end" fill="#475569" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" letter-spacing="1.4">PROFILE.MANIFEST</text>
+<text x="48" y="84" fill="#F8FAFC" font-family="'Avenir Next','Segoe UI',Helvetica,sans-serif" font-size="28" font-weight="800" letter-spacing="1.4">THE HUMAN BEHIND THE PIXELS.</text>
+<text x="48" y="113" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="12" letter-spacing="0.4">
+<tspan fill="#F8FAFC" font-weight="700">Medikonda Nikhil Charan</tspan><tspan fill="#475569">  —  </tspan>
+<tspan fill="#00F5FF">AI/ML Engineer</tspan><tspan fill="#475569">  |  </tspan>
+<tspan fill="#C084FC">Full-Stack Developer</tspan><tspan fill="#475569">  |  </tspan>
+<tspan fill="#FF4D88">Data Analyst</tspan><tspan fill="#475569">  |  </tspan>
+<tspan fill="#39FF88">Cloud Explorer</tspan></text>
+<line x1="48" y1="130" x2="660" y2="130" stroke="#1E293B" stroke-width="1"/>
+<text x="48" y="158" fill="#CBD5E1" font-family="'Avenir Next','Segoe UI',Helvetica,sans-serif" font-size="14">Final-year B.Tech IT student at Vignan&#8217;s Institute of Information Technology, CGPA 8.01.</text>
+<text x="48" y="182" fill="#94A3B8" font-family="'Avenir Next','Segoe UI',Helvetica,sans-serif" font-size="13.5">I build full-stack products with React, Next.js, FastAPI and PostgreSQL — AI wired in via RAG.</text>
+<text x="48" y="205" fill="#94A3B8" font-family="'Avenir Next','Segoe UI',Helvetica,sans-serif" font-size="13.5">At HMI Engineering I automated Python reporting pipelines, cutting manual reporting time by 80%.</text>
+<text x="48" y="228" fill="#94A3B8" font-family="'Avenir Next','Segoe UI',Helvetica,sans-serif" font-size="13.5">Selected for Amazon ML Summer School 2026. I care about tested, maintainable code that ships.</text>
+<rect x="700" y="120" width="308" height="98" rx="8" fill="#070C17" stroke="#1E324B" stroke-width="1"/>
+<text x="716" y="142" fill="#00F5FF" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10" letter-spacing="1.5">// CORE SIGNATURES</text>
+<text x="716" y="164" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5">▸  Full-stack product engineering</text>
+<text x="716" y="182" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5">▸  RAG &amp; LLM applications</text>
+<text x="716" y="200" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5">▸  Data automation &amp; analytics</text>
+<rect x="700" y="226" width="308" height="58" rx="8" fill="#070C17" stroke="#1E324B" stroke-width="1"/>
+<text x="716" y="246" fill="#A855F7" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10" letter-spacing="1.5">// EDUCATION</text>
+<text x="716" y="265" fill="#E2E8F0" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5">B.Tech IT · JNTU-GV · 2024–2027</text>
+<text x="716" y="280" fill="#94A3B8" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="9.5">CGPA 8.01 · Diploma in Computer Engineering</text>
+<text x="48" y="276" fill="#475569" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="9.5" letter-spacing="1.2">OPEN TO: JUNIOR FULLSTACK ENGINEER · AI/ML · GENAI / AGENTS · DATA ANALYST</text>
+</svg>

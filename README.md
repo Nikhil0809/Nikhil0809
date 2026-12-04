@@ -1,108 +1,266 @@
 <div align="center">
 
-<img src="banne.svg" width="640" alt="NIKHIL.EXE"/>
+<img src="assets/hero-banner.svg" width="100%" alt="NIKHIL.EXE — AI, ML and Full-Stack Laboratory"/>
 
-<!-- after running make_portrait.py, uncomment: -->
-<!-- <img src="assets/portrait.svg" width="300" alt="portrait"/> -->
-
-<img src="https://img.shields.io/badge/Medikonda_Nikhil_Charan-0a0e14?style=for-the-badge&logo=github&logoColor=00e5c7"/>
-<img src="https://img.shields.io/badge/Andhra_Pradesh-0a0e14?style=for-the-badge&logo=googlemaps&logoColor=ff4d6d"/>
-<img src="https://komarev.com/ghpvc/?username=Nikhil0809&color=00e5c7&style=for-the-badge&label=VIEWS"/>
+<img src="https://img.shields.io/badge/MEDIKONDA_NIKHIL_CHARAN-0a0e14?style=for-the-badge&logo=github&logoColor=00F5FF"/>
+<img src="https://img.shields.io/badge/ANDHRA_PRADESH,_IN-0a0e14?style=for-the-badge&logo=googlemaps&logoColor=FF2A6D"/>
+<img src="https://img.shields.io/badge/OPEN_TO_WORK-0a0e14?style=for-the-badge&logo=statuspage&logoColor=39FF88"/>
+<img src="https://komarev.com/ghpvc/?username=Nikhil0809&color=00F5FF&style=for-the-badge&label=PROFILE+VIEWS"/>
 
 </div>
 
----
+<img src="assets/divider-cyber.svg" width="100%"/>
 
-### `SEC.01 // THE HUMAN BEHIND THE PIXELS`
+<img src="assets/identity-card.svg" width="100%" alt="The human behind the pixels — Medikonda Nikhil Charan"/>
 
-```text
-> whoami
-  Medikonda Nikhil Charan · final-year B.Tech IT @ Vignan University (CGPA 7.98)
-> experience
-  - Data Analytics Intern @ Thiranex   : dashboards, segmentation, predictive analytics, automation pipelines
-  - ML Intern @ HMI Engineering        : 6 months
-  - AWS AI/ML (AICTE) · Google Android Developer · Google AI-ML : virtual internships
-> achievements
-  - Amazon ML Summer School 2026 · Top 20 SuShacks 2.0 · CodeChef 2★ (1401)
-> status
-  - OPEN TO: Data Analyst · GET · AI/ML · GenAI / Agents · Full Stack
-```
+<img src="assets/divider-cyber.svg" width="100%"/>
 
-### `SEC.02 // TECH ARSENAL`
+`SEC.02 // EXHIBITION ARCHIVE`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,cpp,js,ts,react,nodejs,express,mongodb,mysql,postgres,tensorflow,pytorch,aws,git,docker,vscode&theme=dark"/>
-</p>
+## MY CREATIVE UNIVERSE.
 
-### `SEC.03 // FEATURED BUILDS`
+*Not a list of repositories — a curated gallery of full-stack products, AI experiments, fairness tools, computer-vision builds and data stories.*
+
+<br>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-**🧪 MoleCraft**
-AI-driven drug molecule generator + property predictor.
-`Python` `ML` `RDKit`
-[**▸ INSPECT REPOSITORY**](https://github.com/Nikhil0809/REPO-NAME)
+<a href="https://github.com/Nikhil0809/molecraft"><img src="assets/project-previews/01-molecraft.svg" width="100%" alt="MoleCraft AI preview"/></a>
+
+<code>01 // AI × DRUG DISCOVERY · FULL-STACK</code>
+
+### [MOLECRAFT AI](https://github.com/Nikhil0809/molecraft)
+
+A full-stack drug discovery workspace: generate molecules, predict properties, and ask questions through a RAG pipeline with citation tiering to keep answers grounded.
+
+<code>React</code> · <code>FastAPI</code> · <code>PostgreSQL</code> · <code>RAG</code> · <code>LLM</code>
+
+[**↗ INSPECT REPOSITORY**](https://github.com/Nikhil0809/molecraft)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-**🤖 PROJECT 2**
-One-line description.
-`Python` `LLM` `RAG`
-[**▸ INSPECT REPOSITORY**](https://github.com/Nikhil0809/REPO-NAME)
+<a href="https://github.com/Nikhil0809/testify"><img src="assets/project-previews/02-testify.svg" width="100%" alt="Testify preview"/></a>
+
+<code>02 // ONLINE TESTING PORTAL · REST APIs</code>
+
+### [TESTIFY](https://github.com/Nikhil0809/testify)
+
+An online examination portal with REST endpoints for test creation, submission and result viewing — backed by a schema for questions, attempts and scores.
+
+<code>Node.js</code> · <code>Express</code> · <code>JavaScript</code> · <code>REST APIs</code> · <code>PostgreSQL</code>
+
+[**↗ INSPECT REPOSITORY**](https://github.com/Nikhil0809/testify)
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-**📊 PROJECT 3**
-One-line description.
-`SQL` `Power BI` `Python`
-[**▸ INSPECT REPOSITORY**](https://github.com/Nikhil0809/REPO-NAME)
+<a href="https://github.com/Nikhil0809/bias-nlp"><img src="assets/project-previews/03-bias-nlp.svg" width="100%" alt="Bias Detection in NLP preview"/></a>
+
+<code>03 // ML FAIRNESS · AUDIT TOOL</code>
+
+### [BIAS DETECTION IN NLP](https://github.com/Nikhil0809/bias-nlp)
+
+A Python fairness audit that measures Demographic Parity and Disparate Impact on NLP outputs, with a web view that puts fairness next to accuracy.
+
+<code>Python</code> · <code>NLP</code> · <code>Fairness Metrics</code> · <code>JavaScript</code>
+
+[**↗ INSPECT REPOSITORY**](https://github.com/Nikhil0809/bias-nlp) &nbsp;·&nbsp; [**⚡ LIVE DEMO**](https://bias-nlp.vercel.app)
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-**🌐 PROJECT 4**
-One-line description.
-`React` `Node` `MongoDB`
-[**▸ INSPECT REPOSITORY**](https://github.com/Nikhil0809/REPO-NAME)
+<a href="https://github.com/Nikhil0809/AI-FACE-DETECTION-ATTENDENCE-SYSTEM"><img src="assets/project-previews/04-face-attendance.svg" width="100%" alt="AI face detection attendance preview"/></a>
+
+<code>04 // COMPUTER VISION · ATTENDANCE</code>
+
+### [AI FACE DETECTION ATTENDANCE](https://github.com/Nikhil0809/AI-FACE-DETECTION-ATTENDENCE-SYSTEM)
+
+A real-time face-detection attendance workflow that recognises faces and logs attendance — built end-to-end with TypeScript.
+
+<code>TypeScript</code> · <code>Computer Vision</code> · <code>Face Detection</code>
+
+[**↗ INSPECT REPOSITORY**](https://github.com/Nikhil0809/AI-FACE-DETECTION-ATTENDENCE-SYSTEM)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Nikhil0809/Predictive_Analytics_Project"><img src="assets/project-previews/05-predictive-analytics.svg" width="100%" alt="Predictive analytics preview"/></a>
+
+<code>05 // PREDICTIVE MODELING · FORECASTING</code>
+
+### [PREDICTIVE ANALYTICS](https://github.com/Nikhil0809/Predictive_Analytics_Project)
+
+A forecasting study that turns historical data into future trend predictions — from cleaning and feature work to model evaluation.
+
+<code>Python</code> · <code>Jupyter</code> · <code>Predictive ML</code>
+
+[**↗ INSPECT REPOSITORY**](https://github.com/Nikhil0809/Predictive_Analytics_Project)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Nikhil0809/Business-Entity-Solution"><img src="assets/project-previews/06-business-entity.svg" width="100%" alt="Business entity solution preview"/></a>
+
+<code>06 // AMAZON ML CHALLENGE · ENTITY AI</code>
+
+### [BUSINESS ENTITY SOLUTION](https://github.com/Nikhil0809/Business-Entity-Solution)
+
+An Amazon ML Challenge solution that resolves and matches business entities across messy product data.
+
+<code>Python</code> · <code>Entity Resolution</code> · <code>Amazon ML Challenge</code>
+
+[**↗ INSPECT REPOSITORY**](https://github.com/Nikhil0809/Business-Entity-Solution)
 
 </td>
 </tr>
 </table>
 
-### `SEC.04 // SYSTEM TELEMETRY`
+<img src="assets/divider-cyber.svg" width="100%"/>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nikhil0809&show_icons=true&theme=dark&bg_color=0a0e14&title_color=00e5c7&icon_color=ff4d6d&text_color=e6edf3&border_color=1e2a38"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nikhil0809&layout=donut&theme=dark&bg_color=0a0e14&title_color=00e5c7&text_color=e6edf3&border_color=1e2a38"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Nikhil0809&theme=dark&background=0a0e14&ring=00e5c7&fire=ff4d6d&currStreakLabel=00e5c7&border=1e2a38"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nikhil0809&bg_color=0a0e14&color=00e5c7&line=00e5c7&point=ff4d6d&area=true&hide_border=true"/>
-</p>
+`SEC.03 // R&D ARCHIVE · LOCAL STUDIES`
 
-### `SEC.05 // CONTRIBUTION SNAKE`
+## EXPERIMENTS BEYOND THE TERMINAL.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nikhil0809/Nikhil0809/output/github-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/Nikhil0809/Nikhil0809/output/github-snake.svg" alt="snake"/>
-  </picture>
-</p>
+*Inside the lab: notebook studies, automation scripts and the design playground behind this profile.*
 
-### `SEC.06 // OPEN CHANNELS`
+<br>
 
-<p>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0a0e14?style=for-the-badge&logo=linkedin&logoColor=00e5c7"/></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-0a0e14?style=for-the-badge&logo=gmail&logoColor=ff4d6d"/></a>
-  <a href="https://www.codechef.com/users/YOUR-HANDLE"><img src="https://img.shields.io/badge/CodeChef-0a0e14?style=for-the-badge&logo=codechef&logoColor=00e5c7"/></a>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5c7,100:0a0e14&height=90&section=footer"/></p>
+<a href="https://github.com/Nikhil0809/Data-Analysis-files"><img src="assets/project-previews/lab-01-data-analysis.svg" width="100%" alt="Data analysis lab preview"/></a>
+
+<code>LAB-01 // DATA ANALYSIS · NOTEBOOKS</code>
+
+#### [DATA ANALYSIS FILES](https://github.com/Nikhil0809/Data-Analysis-files)
+
+Notebook-based analysis practice: cleaning, grouping, visualising and interpreting real datasets.
+
+<code>Python</code> · <code>Pandas</code> · <code>Jupyter</code>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Nikhil0809/Automation_script_for_data_cleaning"><img src="assets/project-previews/lab-02-automation.svg" width="100%" alt="Automation lab preview"/></a>
+
+<code>LAB-02 // AUTOMATION · DATA CLEANING</code>
+
+#### [AUTOMATION SCRIPT FOR DATA CLEANING](https://github.com/Nikhil0809/Automation_script_for_data_cleaning)
+
+A Python automation script that cleans raw data and removes repetitive manual prep from the pipeline.
+
+<code>Python</code> · <code>Automation</code> · <code>Data Cleaning</code>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://portfolio-two-coral-44.vercel.app/"><img src="assets/project-previews/lab-03-portfolio.svg" width="100%" alt="Portfolio lab preview"/></a>
+
+<code>LAB-03 // PORTFOLIO · WEB EXPERIENCE</code>
+
+#### [PERSONAL PORTFOLIO](https://portfolio-two-coral-44.vercel.app/)
+
+My personal portfolio site — the design playground behind NIKHIL.EXE.
+
+<code>HTML</code> · <code>CSS</code> · <code>JavaScript</code>
+
+[**↗ VIEW LIVE SITE**](https://portfolio-two-coral-44.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+<sub>MORE EXPERIMENTS LOADING...</sub>
+
+<sub>The lab is never finished. New studies land here as they ship.</sub>
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider-cyber.svg" width="100%"/>
+
+<img src="assets/tech-arsenal.svg" width="100%" alt="My technical arsenal"/>
+
+<img src="assets/divider-cyber.svg" width="100%"/>
+
+`SEC.05 // LIVE TELEMETRY & ACTIVITY MATRIX`
+
+## SYSTEM TELEMETRY.
+
+<div align="center">
+
+<img src="https://img.shields.io/github/followers/Nikhil0809?label=FOLLOWERS&style=for-the-badge&color=00F5FF&labelColor=09101F"/>
+&nbsp;
+<img src="https://img.shields.io/github/stars/Nikhil0809?affiliations=OWNER&label=TOTAL%20STARS&style=for-the-badge&color=FF2A6D&labelColor=09101F"/>
+&nbsp;
+<img src="https://img.shields.io/badge/CODECHEF-2%E2%98%85%20%C2%B7%201401-39FF88?style=for-the-badge&logo=codechef&logoColor=FFFFFF&labelColor=09101F"/>
+
+<br><br>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Nikhil0809&theme=tokyonight" width="100%" alt="GitHub profile details"/>
+
+<table>
+<tr>
+<td width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Nikhil0809&theme=tokyonight" width="100%" alt="GitHub stats"/></td>
+<td width="50%"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Nikhil0809&theme=tokyonight" width="100%" alt="Most used languages"/></td>
+</tr>
+</table>
+
+<img src="https://streak-stats.demolab.com?user=Nikhil0809&theme=tokyonight&background=050811&border=1E3A5F&ring=00F5FF&fire=FF2A6D&currStreakLabel=00F5FF&sideLabels=C084FC&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="GitHub streak"/>
+
+<br>
+
+<img src="assets/activity-matrix.svg" width="100%" alt="GitHub contribution matrix"/>
+
+<br>
+
+<img src="assets/achievements-bar.svg" width="100%" alt="Achievements and credentials"/>
+
+</div>
+
+<img src="assets/divider-cyber.svg" width="100%"/>
+
+`SEC.06 // LIVE CONTRIBUTION GRID · AUTOMATED VIA GITHUB ACTIONS`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nikhil0809/Nikhil0809/output/github-snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/Nikhil0809/Nikhil0809/output/github-snake.svg" alt="GitHub contribution snake"/>
+</picture>
+
+</div>
+
+<img src="assets/divider-cyber.svg" width="100%"/>
+
+`SEC.07 // ROOT SHELL SIMULATION`
+
+<img src="assets/secret-terminal.svg" width="100%" alt="NIKHIL.EXE root shell"/>
+
+<img src="assets/divider-cyber.svg" width="100%"/>
+
+<img src="assets/connect-hub.svg" width="100%" alt="Let's build something unexpected"/>
+
+<div align="center">
+
+<a href="https://github.com/Nikhil0809"><img src="https://img.shields.io/badge/GITHUB-@Nikhil0809-00F5FF?style=for-the-badge&logo=github&logoColor=050811&labelColor=09101F"/></a> &nbsp; <a href="https://www.linkedin.com/in/medikonda-nikhil-charan-a5587a359/"><img src="https://img.shields.io/badge/LINKEDIN-medikonda--nikhil--charan-A855F7?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=09101F"/></a> &nbsp; <a href="https://portfolio-two-coral-44.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-39FF88?style=for-the-badge&logo=vercel&logoColor=050811&labelColor=09101F"/></a>
+
+<br><br>
+
+<a href="mailto:medikondanikhilcharan@gmail.com"><img src="https://img.shields.io/badge/EMAIL-medikondanikhilcharan%40gmail.com-FF2A6D?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=09101F"/></a> &nbsp; <a href="https://www.codechef.com/users/tape_comic"><img src="https://img.shields.io/badge/CODECHEF-tape__comic-00F5FF?style=for-the-badge&logo=codechef&logoColor=FFFFFF&labelColor=09101F"/></a>
+
+<br><br>
+
+<img src="assets/footer-banner.svg" width="100%" alt="Welcome to NIKHIL.EXE"/>
+
+</div>
